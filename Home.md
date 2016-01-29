@@ -44,13 +44,18 @@ Build command if modifying the network (not needed if only modifying the route p
 
 * netconvert –c huntcol.netccfg
 
+**Change Simulation**
+
+You can set simulation parameters using the 'ParameterGUI.sh'y application. In some system, it is denied from creating a file, in which case you can use the Shoes ruby toolkit to run it, or edit the file 'parameters.txt' directly.
+* Using the file, you can set what percent of vehicles are autonomous vs. manual, in addition to setting various properties for both groups of vehicles.
+
+Afterwards, you can create the new route file by running the 'inputConverter.rb' file where the first argument is the network name and the second argument is the duration of the simulation:
+
+* ruby inputConverter.rb huntcol 7200
+
 You can change the range for which the simulation runs by editing the huntcol.sumocfg file lines with ‘begin value’ and ‘end value’
 * If lowering the end time from 3600 ticks, there are no issues.
-* However, if raising to simulate for longer, you have to generate a longer traffic file using the inputConverter.rb script. Specifically, run it again with the first argument being the network name and the second argument being the duration of the simulation:
-
-	ruby inputConverter.rb huntcol 7200
-
-Note: if using the old traffic file the cars will simply stop being generated after 1 hour
+* However, if raising to simulate for longer, you have to generate a longer traffic file using the 'inputConverter.rb' script.
 
 You can reduce the size of the output file by about 60 percent (without sampling) by using the outputProcessor.rb file. The first argument is the network name and the second is the sampling rate (default is 10):
 
