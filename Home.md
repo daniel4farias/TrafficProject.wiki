@@ -9,27 +9,24 @@ Welcome to the TrafficProject wiki!
 4. Check correct installation on terminal with some command (e.g. "g++ --version")
 
 
-Installing eclipse (if you want it as an editor):
-Get “Eclipse IDE for C/C++ Developers” at: http://www.eclipse.org/downloads/
-	Might have to install Java Development Kit: 
-http://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.html
+**Installing eclipse (if you want it as an editor):**
 
-	In Eclipse install the required packages:
-Help => Install New Software => Under "Work with" select "Mars - http://download.eclipse.org/releases/mars" under the options
-Under "Name", expand "Programming Language" => Get "C/C++ Development Tools" and any other related C/C++ package => "Next" => "Next" => "Finish".
-Create a C++ project through “File” => “New” => “Project”
-Compile the project to create the binaries then run the program
+1. Get “Eclipse IDE for C/C++ Developers” at: http://www.eclipse.org/downloads/
+2. You might have to install Java Development Kit: 
+    * http://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.html
+3. In Eclipse install the required packages:
+ * Help => Install New Software => Under the "Work with" drop down menu select "Mars - http://download.eclipse.org/releases/mars"
+ * Under "Name", expand "Programming Language" => Get any language packages you want (C++, Ruby, Python)
 
+**Setting up SUMO:**
 
-Setting up SUMO:
-Get the downloads at:
-http://www.dlr.de/ts/en/desktopdefault.aspx/tabid-9883/16931_read-41000/
-Add “dir/sumo/bin” to the environment variable
-Here is a tutorial for learning SUMO:
-http://sumo.dlr.de/wiki/Tutorials
-Download the sources package from the SUMO website.
-Unzip in the contents in the eclipse directory being used.
-Create a new C++ project from within eclipse using the same name as the source folder and it will create the project with all the source files.
+1. Get the downloads at:
+   * http://www.dlr.de/ts/en/desktopdefault.aspx/tabid-9883/16931_read-41000/
+2. Add “dir/sumo/bin” to the environment variable
+3. Here is a tutorial for learning SUMO:
+   * http://sumo.dlr.de/wiki/Tutorials
+3. Download the sources package from the SUMO website and unzip it.
+4. For eclipse: Unzip it onto the Eclipse workspace, then create a new C++ project from within eclipse using the same name as the source folder and it will create the project with all the source files.
 
 
 
