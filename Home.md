@@ -23,36 +23,33 @@ Welcome to the TrafficProject wiki!
 1. Get the downloads at:
    * http://www.dlr.de/ts/en/desktopdefault.aspx/tabid-9883/16931_read-41000/
 2. Add “dir/sumo/bin” to the environment variable
-3. Here is a tutorial for learning SUMO:
-   * http://sumo.dlr.de/wiki/Tutorials
 3. Download the sources package from the SUMO website and unzip it.
-4. For eclipse: Unzip it onto the Eclipse workspace, then create a new C++ project from within eclipse using the same name as the source folder and it will create the project with all the source files.
+4. Here is a tutorial for learning SUMO:
+   * http://sumo.dlr.de/wiki/Tutorials
+5. For eclipse: Unzip it onto the Eclipse workspace, then create a new C++ project from within eclipse using the same name as the source folder and it will create the project with all the source files.
+   * This is only necessary if you want to change the SUMO source code
 
 
-
-
-
-
-Network Specifics -
+**Network Specifics:**
 
 Simply run the simulation using the SUMO GUI by opening the ‘quickstart.sumocfg’ in the network folder.
 
 You can run and produce various types of output files (included in the zip) using command line. Some examples:
 
-sumo –c quickstart.sumocfg --netstate-dump file.dump
-	for raw vehicle location (pretty efficient  and readable representation)
-sumo –c quickstart.sumocfg --emission-output file.dump
-	extremely large file with emission information, not included in zip
+1. sumo –c quickstart.sumocfg --netstate-dump file.dump
+	* for raw vehicle location (pretty efficient  and readable representation)
+2. sumo –c quickstart.sumocfg --emission-output file.dump
+	* extremely large file with emission information, not included in zip
 
-Build command if modifying the network (not needed if only modifying the route produced by my ruby program):
+Build command if modifying the network (not needed if only modifying the route produced by the ruby files):
 
-netconvert –c quickstart.netccfg
+* netconvert –c quickstart.netccfg
 
 You can change the range for which the simulation runs by editing the quickstart.sumocfg file lines with ‘begin value’ and ‘end value’
-If lowering the end time from 3600 ticks, there are no issues.
-However, if raising to simulate for longer, you have to generate a longer traffic file using the conver.rb script. Specifically, change the following line:
+* If lowering the end time from 3600 ticks, there are no issues.
+* However, if raising to simulate for longer, you have to generate a longer traffic file using the inputConverter.rb script. Specifically, run it again with the first argument being the network name and the second argument being the duration of the simulation:
 
-(0..60*60).step(1) do |start_time|
+	ruby inputConverter.rb huntcol 7200
 
 Note: if using the old traffic file the cars will simply stop being generated after 1 hour
 
