@@ -40,7 +40,7 @@ You can run and produce various types of output files using command line. Some e
 2. sumo –c huntcol.sumocfg --emission-output file.dump
 	* extremely large file with emission information, not included in zip
 
-Build command if modifying the network (not needed if only modifying the route produced by the ruby files):
+If modifying the network itself, you can re-build it using the following command:
 
 * netconvert –c huntcol.netccfg
 
