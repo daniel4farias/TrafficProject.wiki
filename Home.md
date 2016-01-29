@@ -1,6 +1,7 @@
 Welcome to the TrafficProject wiki!
 
 **Installing a C++ compiler (Cigwin or MinGW):**
+
 1. Download the installer at https://cygwin.com/install.html
    * (Alternative, MinGW at http://www.mingw.org/category/wiki/download works)
 2. Run the installer and when picking packages make sure to actually select them (most are selected like Davel)
