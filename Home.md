@@ -35,16 +35,16 @@ Simply run the simulation using the SUMO GUI by opening the file ‘huntcol.sumo
 
 You can run and produce various types of output files using command line. Some examples:
 
-1. sumo –c quickstart.sumocfg --netstate-dump file.dump
+1. sumo –c huntcol.sumocfg --netstate-dump file.dump
 	* for raw vehicle location (pretty efficient  and readable representation)
-2. sumo –c quickstart.sumocfg --emission-output file.dump
+2. sumo –c huntcol.sumocfg --emission-output file.dump
 	* extremely large file with emission information, not included in zip
 
 Build command if modifying the network (not needed if only modifying the route produced by the ruby files):
 
 * netconvert –c huntcol.netccfg
 
-You can change the range for which the simulation runs by editing the quickstart.sumocfg file lines with ‘begin value’ and ‘end value’
+You can change the range for which the simulation runs by editing the huntcol.sumocfg file lines with ‘begin value’ and ‘end value’
 * If lowering the end time from 3600 ticks, there are no issues.
 * However, if raising to simulate for longer, you have to generate a longer traffic file using the inputConverter.rb script. Specifically, run it again with the first argument being the network name and the second argument being the duration of the simulation:
 
@@ -56,3 +56,6 @@ You can reduce the size of the output file by about 60 percent (without sampling
 
  * ruby outputProcessor.rb huntcol 1
 
+Files for traffic signal control will be added in a couple days. There is a placeholder "runner-example.py" file that shows how to do it in a general sense.
+
+Files for platoon formation and control will also be added soon.
