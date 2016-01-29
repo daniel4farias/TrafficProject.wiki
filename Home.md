@@ -34,7 +34,7 @@ Welcome to the TrafficProject wiki!
 
 Simply run the simulation using the SUMO GUI by opening the file ‘huntcol.sumocfg’ in the network folder.
 
-You can run and produce various types of output files (included in the zip) using command line. Some examples:
+You can run and produce various types of output files using command line. Some examples:
 
 1. sumo –c quickstart.sumocfg --netstate-dump file.dump
 	* for raw vehicle location (pretty efficient  and readable representation)
