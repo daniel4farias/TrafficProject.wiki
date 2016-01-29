@@ -1,4 +1,4 @@
-Welcome to the TrafficProject wiki!
+Welcome to the TrafficProject wiki! Skip to whatever section pertains to you.
 
 **Installing a C++ compiler (Cigwin or MinGW):**
 
