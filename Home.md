@@ -46,7 +46,7 @@ Build command if modifying the network (not needed if only modifying the route p
 
 **Change Simulation**
 
-You can set simulation parameters using the 'ParameterGUI.sh'y application. In some system, it is denied from creating a file, in which case you can use the Shoes ruby toolkit to run it, or edit the file 'parameters.txt' directly.
+You can set simulation parameters using the 'ParameterGUI.shy' application. In some systems, it is denied from creating a file, in which case you can use the Shoes ruby toolkit to run 'ParameterGUI.rb', or edit the file 'parameters.txt' directly.
 * Using the file, you can set what percent of vehicles are autonomous vs. manual, in addition to setting various properties for both groups of vehicles.
 
 Afterwards, you can create the new route file by running the 'inputConverter.rb' file where the first argument is the network name and the second argument is the duration of the simulation:
