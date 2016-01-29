@@ -43,7 +43,7 @@ You can run and produce various types of output files using command line. Some e
 
 Build command if modifying the network (not needed if only modifying the route produced by the ruby files):
 
-* netconvert –c quickstart.netccfg
+* netconvert –c huntcol.netccfg
 
 You can change the range for which the simulation runs by editing the quickstart.sumocfg file lines with ‘begin value’ and ‘end value’
 * If lowering the end time from 3600 ticks, there are no issues.
@@ -52,4 +52,8 @@ You can change the range for which the simulation runs by editing the quickstart
 	ruby inputConverter.rb huntcol 7200
 
 Note: if using the old traffic file the cars will simply stop being generated after 1 hour
+
+You can reduce the size of the output file by about 60 percent (without sampling) by using the outputProcessor.rb file. The first argument is the network name and the second is the sampling rate (default is 10):
+
+ * ruby outputProcessor.rb huntcol 1
 
