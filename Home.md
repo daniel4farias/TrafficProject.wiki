@@ -20,13 +20,12 @@ Welcome to the TrafficProject wiki! Skip to whatever section pertains to you.
 
 **Setting up SUMO:**
 
-1. Get the downloads at:
+1. Get the downloads at the link below and unzip then:
    * http://www.dlr.de/ts/en/desktopdefault.aspx/tabid-9883/16931_read-41000/
 2. Add “dir/sumo/bin” to the environment variable
-3. Download the sources package from the SUMO website and unzip it.
-4. Here is a tutorial for learning SUMO:
+3. Here is a tutorial for learning SUMO:
    * http://sumo.dlr.de/wiki/Tutorials
-5. For eclipse: Unzip it onto the Eclipse workspace, then create a new C++ project from within eclipse using the same name as the source folder and it will create the project with all the source files.
+4. For eclipse: Unzip it onto the Eclipse workspace, then create a new C++ project from within eclipse using the same name as the source folder and it will create the project with all the source files.
    * This is only necessary if you want to change the SUMO source code
 
 
